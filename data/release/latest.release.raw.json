@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 704,
       "digest": "sha256:ce84abcd44a81deb0e5eddf45bdeebdcbabfae3ac6623f577db5a322301cb9dd",
-      "download_count": 130,
+      "download_count": 169,
       "created_at": "2026-11-25T13:19:03Z",
       "updated_at": "2026-11-25T13:19:03Z",
       "browser_download_url": "https://github.com/FairwindsOps/polaris/releases/download/v10.2.7/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3693,
       "digest": "sha256:baeb45370d26dbadc00bc87728c2ac8676c4f594fb2bb891b0bf541d6be49eea",
-      "download_count": 24,
+      "download_count": 33,
       "created_at": "2026-11-25T13:19:04Z",
       "updated_at": "2026-11-25T13:19:05Z",
       "browser_download_url": "https://github.com/FairwindsOps/polaris/releases/download/v10.2.7/checksums.txt.sigstore.json"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 15220947,
       "digest": "sha256:f528fc33ee94e40382837f983c218a985ba94955ca0453fc72c38ffc0c9cb445",
-      "download_count": 59,
+      "download_count": 71,
       "created_at": "2026-11-25T13:19:01Z",
       "updated_at": "2026-11-25T13:19:02Z",
       "browser_download_url": "https://github.com/FairwindsOps/polaris/releases/download/v10.2.7/polaris_10.2.7_darwin_arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 16330974,
       "digest": "sha256:ff861fcadb56563dbe7524835384bb4c5813c913ffa3fbe081e4fd1b6037fe81",
-      "download_count": 395,
+      "download_count": 609,
       "created_at": "2026-11-25T13:19:01Z",
       "updated_at": "2026-11-25T13:19:02Z",
       "browser_download_url": "https://github.com/FairwindsOps/polaris/releases/download/v10.2.7/polaris_10.2.7_linux_amd64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 3841,
       "digest": "sha256:d62f20a8b7d026df768711ace03e10c552c91998ac39525231690f6653f19eea",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-11-25T13:19:04Z",
       "updated_at": "2026-11-25T13:19:04Z",
       "browser_download_url": "https://github.com/FairwindsOps/polaris/releases/download/v10.2.7/polaris_10.2.7_linux_amd64.tar.gz.sigstore.json"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 14489276,
       "digest": "sha256:8ea41fc82399d19e784155cec5962d2924ba0b2aee3f929d9a515548b916571e",
-      "download_count": 20,
+      "download_count": 22,
       "created_at": "2026-11-25T13:19:01Z",
       "updated_at": "2026-11-25T13:19:02Z",
       "browser_download_url": "https://github.com/FairwindsOps/polaris/releases/download/v10.2.7/polaris_10.2.7_linux_arm64.tar.gz"
