@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 14 | 2 | 0 | 0 | 31 |
-| last60d | 2026-10-05 | 2 | 24 | 5 | 2 | 3 | 43 |
-| 90d | 2026-09-05 | 5 | 34 | 5 | 4 | 3 | 56 |
-| last180d | 2026-06-07 | 7 | 55 | 5 | 7 | 4 | 80 |
-| 360d | 2025-12-09 | 13 | 65 | 5 | 10 | 4 | 98 |
-| last720d | 2024-12-14 | 22 | 81 | 5 | 19 | 4 | 120 |
+| 30d | 2026-11-05 | 1 | 14 | 2 | 0 | 0 | 31 |
+| last60d | 2026-10-06 | 2 | 24 | 5 | 2 | 3 | 43 |
+| 90d | 2026-09-06 | 5 | 34 | 5 | 4 | 3 | 56 |
+| last180d | 2026-06-08 | 7 | 55 | 5 | 7 | 4 | 80 |
+| 360d | 2025-12-10 | 13 | 65 | 5 | 10 | 4 | 98 |
+| last720d | 2024-12-15 | 22 | 81 | 5 | 19 | 4 | 120 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for polaris lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:23:36Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:12:35Z._
