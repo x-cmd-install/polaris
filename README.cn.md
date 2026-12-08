@@ -30,8 +30,8 @@ x install polaris
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 1/17 approved changesets -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (0/10) — Found 0/16 approved changesets -- score normalized to 0
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
@@ -48,7 +48,7 @@ x install polaris
 
 ## 流行度
 
-- **Star**: 3,404 · **Fork**: 230 · **开放 issue**: 266 · **贡献者**: 56
+- **Star**: 3,405 · **Fork**: 230 · **开放 issue**: 266 · **贡献者**: 56
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install polaris
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 12 | 2 | 0 | 0 | 27 |
-| last60d | 2026-10-07 | 2 | 24 | 5 | 2 | 3 | 38 |
-| 90d | 2026-09-07 | 5 | 33 | 5 | 4 | 3 | 53 |
-| last180d | 2026-06-09 | 7 | 55 | 5 | 7 | 4 | 80 |
-| 360d | 2025-12-11 | 13 | 65 | 5 | 10 | 4 | 98 |
-| last720d | 2024-12-16 | 22 | 80 | 5 | 19 | 4 | 120 |
+| 30d | 2026-11-08 | 1 | 12 | 2 | 0 | 0 | 27 |
+| last60d | 2026-10-09 | 2 | 20 | 5 | 2 | 3 | 38 |
+| 90d | 2026-09-09 | 5 | 32 | 5 | 4 | 3 | 53 |
+| last180d | 2026-06-11 | 7 | 55 | 5 | 6 | 4 | 80 |
+| 360d | 2025-12-13 | 13 | 65 | 5 | 10 | 4 | 98 |
+| last720d | 2024-12-18 | 22 | 80 | 5 | 19 | 4 | 120 |
 
 ## Release 资产
 
@@ -95,4 +95,4 @@ polaris 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T09:15:51Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T13:25:44Z._
