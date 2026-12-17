@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,410 · **Forks**: 235 · **Open issues**: 266 · **Contributors**: 56
+- **Stars**: 3,410 · **Forks**: 234 · **Open issues**: 266 · **Contributors**: 56
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 2 | 11 | 2 | 0 | 0 | 9 |
-| last60d | 2026-10-17 | 3 | 22 | 2 | 0 | 0 | 40 |
-| 90d | 2026-09-17 | 4 | 32 | 5 | 2 | 3 | 49 |
-| last180d | 2026-06-19 | 8 | 57 | 5 | 6 | 4 | 82 |
-| 360d | 2025-12-21 | 14 | 67 | 5 | 10 | 4 | 100 |
-| last720d | 2024-12-26 | 23 | 82 | 5 | 19 | 4 | 121 |
+| 30d | 2026-11-17 | 2 | 10 | 2 | 0 | 0 | 9 |
+| last60d | 2026-10-18 | 3 | 22 | 2 | 0 | 0 | 40 |
+| 90d | 2026-09-18 | 4 | 31 | 5 | 2 | 3 | 49 |
+| last180d | 2026-06-20 | 8 | 57 | 5 | 6 | 4 | 82 |
+| 360d | 2025-12-22 | 14 | 67 | 5 | 10 | 4 | 100 |
+| last720d | 2024-12-27 | 23 | 82 | 5 | 19 | 4 | 121 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for polaris lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T16:11:22Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T11:07:24Z._
