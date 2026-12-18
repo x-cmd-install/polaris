@@ -42,49 +42,49 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v10.2.8` (2026-12-10)
-- **Last commit**: 2026-12-16
+- **Latest**: `v10.2.9` (2026-12-17)
+- **Last commit**: 2026-12-17
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 3,410 · **Forks**: 234 · **Open issues**: 266 · **Contributors**: 56
+- **Stars**: 3,409 · **Forks**: 234 · **Open issues**: 266 · **Contributors**: 56
 
 ## Totals (cumulative)
 
-- **Releases**: 114 · **Merged PRs**: 663 · **Open PRs**: 5 · **Closed issues**: 253 · **Open issues**: 13 · **Commits**: 1166
+- **Releases**: 115 · **Merged PRs**: 664 · **Open PRs**: 5 · **Closed issues**: 253 · **Open issues**: 13 · **Commits**: 1169
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 2 | 10 | 2 | 0 | 0 | 9 |
-| last60d | 2026-10-18 | 3 | 22 | 2 | 0 | 0 | 40 |
-| 90d | 2026-09-18 | 4 | 31 | 5 | 2 | 3 | 49 |
-| last180d | 2026-06-20 | 8 | 57 | 5 | 6 | 4 | 82 |
-| 360d | 2025-12-22 | 14 | 67 | 5 | 10 | 4 | 100 |
-| last720d | 2024-12-27 | 23 | 82 | 5 | 19 | 4 | 121 |
+| 30d | 2026-11-18 | 3 | 10 | 2 | 0 | 0 | 12 |
+| last60d | 2026-10-19 | 4 | 23 | 2 | 0 | 0 | 43 |
+| 90d | 2026-09-19 | 4 | 32 | 5 | 2 | 3 | 52 |
+| last180d | 2026-06-21 | 9 | 58 | 5 | 6 | 4 | 85 |
+| 360d | 2025-12-23 | 15 | 68 | 5 | 10 | 4 | 103 |
+| last720d | 2024-12-28 | 24 | 83 | 5 | 19 | 4 | 124 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/FairwindsOps/polaris/releases/download/v10.2.8/checksums.txt) | 704 B | `other` |
-| [checksums.txt.sigstore.json](https://github.com/FairwindsOps/polaris/releases/download/v10.2.8/checksums.txt.sigstore.json) | 4.0 KiB | `other` |
-| [polaris_10.2.8_darwin_amd64.tar.gz](https://github.com/FairwindsOps/polaris/releases/download/v10.2.8/polaris_10.2.8_darwin_amd64.tar.gz) | 15.9 MiB | `native/darwin/x64` |
-| [polaris_10.2.8_darwin_amd64.tar.gz.sigstore.json](https://github.com/FairwindsOps/polaris/releases/download/v10.2.8/polaris_10.2.8_darwin_amd64.tar.gz.sigstore.json) | 3.9 KiB | `native/darwin/x64` |
-| [polaris_10.2.8_darwin_arm64.tar.gz](https://github.com/FairwindsOps/polaris/releases/download/v10.2.8/polaris_10.2.8_darwin_arm64.tar.gz) | 14.5 MiB | `native/darwin/arm64` |
-| [polaris_10.2.8_darwin_arm64.tar.gz.sigstore.json](https://github.com/FairwindsOps/polaris/releases/download/v10.2.8/polaris_10.2.8_darwin_arm64.tar.gz.sigstore.json) | 3.9 KiB | `native/darwin/arm64` |
-| [polaris_10.2.8_linux_amd64.tar.gz](https://github.com/FairwindsOps/polaris/releases/download/v10.2.8/polaris_10.2.8_linux_amd64.tar.gz) | 15.6 MiB | `native/linux/x64` |
-| [polaris_10.2.8_linux_amd64.tar.gz.sigstore.json](https://github.com/FairwindsOps/polaris/releases/download/v10.2.8/polaris_10.2.8_linux_amd64.tar.gz.sigstore.json) | 3.8 KiB | `native/linux/x64` |
-| [polaris_10.2.8_linux_arm64.tar.gz](https://github.com/FairwindsOps/polaris/releases/download/v10.2.8/polaris_10.2.8_linux_arm64.tar.gz) | 13.8 MiB | `native/linux/arm64` |
-| [polaris_10.2.8_linux_arm64.tar.gz.sigstore.json](https://github.com/FairwindsOps/polaris/releases/download/v10.2.8/polaris_10.2.8_linux_arm64.tar.gz.sigstore.json) | 4.0 KiB | `native/linux/arm64` |
-| [polaris_10.2.8_linux_armv6.tar.gz](https://github.com/FairwindsOps/polaris/releases/download/v10.2.8/polaris_10.2.8_linux_armv6.tar.gz) | 14.7 MiB | `native/linux/arm` |
-| [polaris_10.2.8_linux_armv6.tar.gz.sigstore.json](https://github.com/FairwindsOps/polaris/releases/download/v10.2.8/polaris_10.2.8_linux_armv6.tar.gz.sigstore.json) | 3.8 KiB | `native/linux/arm` |
-| [polaris_10.2.8_linux_armv7.tar.gz](https://github.com/FairwindsOps/polaris/releases/download/v10.2.8/polaris_10.2.8_linux_armv7.tar.gz) | 14.7 MiB | `native/linux/arm` |
-| [polaris_10.2.8_linux_armv7.tar.gz.sigstore.json](https://github.com/FairwindsOps/polaris/releases/download/v10.2.8/polaris_10.2.8_linux_armv7.tar.gz.sigstore.json) | 3.9 KiB | `native/linux/arm` |
-| [polaris_10.2.8_windows_amd64.tar.gz](https://github.com/FairwindsOps/polaris/releases/download/v10.2.8/polaris_10.2.8_windows_amd64.tar.gz) | 16.0 MiB | `native/win/x64` |
-| [polaris_10.2.8_windows_amd64.tar.gz.sigstore.json](https://github.com/FairwindsOps/polaris/releases/download/v10.2.8/polaris_10.2.8_windows_amd64.tar.gz.sigstore.json) | 3.9 KiB | `native/win/x64` |
+| [checksums.txt](https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/checksums.txt) | 704 B | `other` |
+| [checksums.txt.sigstore.json](https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/checksums.txt.sigstore.json) | 3.7 KiB | `other` |
+| [polaris_10.2.9_darwin_amd64.tar.gz](https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_darwin_amd64.tar.gz) | 15.9 MiB | `native/darwin/x64` |
+| [polaris_10.2.9_darwin_amd64.tar.gz.sigstore.json](https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_darwin_amd64.tar.gz.sigstore.json) | 3.6 KiB | `native/darwin/x64` |
+| [polaris_10.2.9_darwin_arm64.tar.gz](https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_darwin_arm64.tar.gz) | 14.5 MiB | `native/darwin/arm64` |
+| [polaris_10.2.9_darwin_arm64.tar.gz.sigstore.json](https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_darwin_arm64.tar.gz.sigstore.json) | 3.6 KiB | `native/darwin/arm64` |
+| [polaris_10.2.9_linux_amd64.tar.gz](https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_linux_amd64.tar.gz) | 15.6 MiB | `native/linux/x64` |
+| [polaris_10.2.9_linux_amd64.tar.gz.sigstore.json](https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_linux_amd64.tar.gz.sigstore.json) | 3.7 KiB | `native/linux/x64` |
+| [polaris_10.2.9_linux_arm64.tar.gz](https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_linux_arm64.tar.gz) | 13.8 MiB | `native/linux/arm64` |
+| [polaris_10.2.9_linux_arm64.tar.gz.sigstore.json](https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_linux_arm64.tar.gz.sigstore.json) | 3.7 KiB | `native/linux/arm64` |
+| [polaris_10.2.9_linux_armv6.tar.gz](https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_linux_armv6.tar.gz) | 14.7 MiB | `native/linux/arm` |
+| [polaris_10.2.9_linux_armv6.tar.gz.sigstore.json](https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_linux_armv6.tar.gz.sigstore.json) | 3.7 KiB | `native/linux/arm` |
+| [polaris_10.2.9_linux_armv7.tar.gz](https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_linux_armv7.tar.gz) | 14.7 MiB | `native/linux/arm` |
+| [polaris_10.2.9_linux_armv7.tar.gz.sigstore.json](https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_linux_armv7.tar.gz.sigstore.json) | 3.6 KiB | `native/linux/arm` |
+| [polaris_10.2.9_windows_amd64.tar.gz](https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_windows_amd64.tar.gz) | 16.0 MiB | `native/win/x64` |
+| [polaris_10.2.9_windows_amd64.tar.gz.sigstore.json](https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_windows_amd64.tar.gz.sigstore.json) | 3.7 KiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -95,4 +95,4 @@ Install metadata for polaris lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T11:07:24Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:25:39Z._
