@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 704,
       "digest": "sha256:6f4b001f895a8dbb06970bb8ccce3c3920fb6f160632c10e401a811594ba6a5b",
-      "download_count": 49,
+      "download_count": 133,
       "created_at": "2026-12-17T18:11:48Z",
       "updated_at": "2026-12-17T18:11:49Z",
       "browser_download_url": "https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3752,
       "digest": "sha256:f1fb87275743f57515fdb1833449e612d2a25046619793bfafe6901089ac33c4",
-      "download_count": 32,
+      "download_count": 73,
       "created_at": "2026-12-17T18:11:51Z",
       "updated_at": "2026-12-17T18:11:52Z",
       "browser_download_url": "https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/checksums.txt.sigstore.json"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 16682160,
       "digest": "sha256:5c963736fde1432a15864c28fd9e02af832cd17edcf8cc99aaa05502f94cdf92",
-      "download_count": 5,
+      "download_count": 14,
       "created_at": "2026-12-17T18:11:47Z",
       "updated_at": "2026-12-17T18:11:48Z",
       "browser_download_url": "https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_darwin_amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3705,
       "digest": "sha256:b9a57396166f20a4eb84394cdb6c249520f4aa805f39d325f894befa67d74286",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-17T18:11:50Z",
       "updated_at": "2026-12-17T18:11:51Z",
       "browser_download_url": "https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_darwin_amd64.tar.gz.sigstore.json"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 15237551,
       "digest": "sha256:55dcf2e21aa868e1a5aaa9608499f302444bd06c7cf059976a2385e661990e47",
-      "download_count": 27,
+      "download_count": 49,
       "created_at": "2026-12-17T18:11:48Z",
       "updated_at": "2026-12-17T18:11:50Z",
       "browser_download_url": "https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_darwin_arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 3658,
       "digest": "sha256:ef38a864c89c51778be07d8c8ed04621171d21deb6207cf998b3380398df836b",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-17T18:11:51Z",
       "updated_at": "2026-12-17T18:11:51Z",
       "browser_download_url": "https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_darwin_arm64.tar.gz.sigstore.json"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 16347918,
       "digest": "sha256:640b40ab485fd4bf139ab7f3b0cecaa2ac678955d6dd165f09d2eacac1b9f666",
-      "download_count": 98,
+      "download_count": 408,
       "created_at": "2026-12-17T18:11:47Z",
       "updated_at": "2026-12-17T18:11:48Z",
       "browser_download_url": "https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_linux_amd64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 3807,
       "digest": "sha256:ea1e1912abc17766192649de494a98fdea6dc5ad6ab31730914aa6884cfc5c45",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-17T18:11:50Z",
       "updated_at": "2026-12-17T18:11:51Z",
       "browser_download_url": "https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_linux_amd64.tar.gz.sigstore.json"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 14508430,
       "digest": "sha256:6396de22cf91113cf313b574a23bbe8e28cb20facf5eefb0b11e8491e63b10ea",
-      "download_count": 25,
+      "download_count": 49,
       "created_at": "2026-12-17T18:11:47Z",
       "updated_at": "2026-12-17T18:11:48Z",
       "browser_download_url": "https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_linux_arm64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 3799,
       "digest": "sha256:7f2409a8bab9042bac5b67ea6e17b0da38e1c4ff2f12e9a8eab34fe1b899b795",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-17T18:11:50Z",
       "updated_at": "2026-12-17T18:11:50Z",
       "browser_download_url": "https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_linux_arm64.tar.gz.sigstore.json"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 15430654,
       "digest": "sha256:22cf75380910c6bf93464254febc7ba58ddf07a38b339925a179c530b70d8d5a",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-17T18:11:48Z",
       "updated_at": "2026-12-17T18:11:49Z",
       "browser_download_url": "https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_linux_armv6.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 3756,
       "digest": "sha256:7bcf877a48e0305fed82c22b64b202ba39fdf465ab921445340c4e9935cbe036",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-17T18:11:51Z",
       "updated_at": "2026-12-17T18:11:51Z",
       "browser_download_url": "https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_linux_armv6.tar.gz.sigstore.json"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 15409800,
       "digest": "sha256:58aedb5a434ababe6e40721dec0b9e2798fb85e69cc8650e6d797f5f10cd1f61",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-17T18:11:47Z",
       "updated_at": "2026-12-17T18:11:48Z",
       "browser_download_url": "https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_linux_armv7.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 3658,
       "digest": "sha256:b6e49c92a731d9ddb5ee89325253aca707b8f9eda66ee6d68fa27b3d0de3ce86",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-17T18:11:50Z",
       "updated_at": "2026-12-17T18:11:50Z",
       "browser_download_url": "https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_linux_armv7.tar.gz.sigstore.json"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 16823018,
       "digest": "sha256:0e2cf58b19368613d6dcb87a6fc888672636830629e6fec065f62bcfc62559c3",
-      "download_count": 8,
+      "download_count": 15,
       "created_at": "2026-12-17T18:11:48Z",
       "updated_at": "2026-12-17T18:11:49Z",
       "browser_download_url": "https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_windows_amd64.tar.gz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 3752,
       "digest": "sha256:3bfc75ab179ee1b199b3185207e9b7c0d972c3ca8832444f34806f95be2f6e3b",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-17T18:11:51Z",
       "updated_at": "2026-12-17T18:11:52Z",
       "browser_download_url": "https://github.com/FairwindsOps/polaris/releases/download/v10.2.9/polaris_10.2.9_windows_amd64.tar.gz.sigstore.json"
