@@ -14,12 +14,12 @@ x install polaris
 
 ## Code insight
 
-Total: **21,966** lines of code across **484** files in the top 5 languages.
+Total: **22,038** lines of code across **485** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Yaml | 9,504 | 281 | 56 | 411 |
-| Go | 7,149 | 656 | 843 | 44 |
+| Go | 7,221 | 664 | 857 | 45 |
 | Json | 3,432 | 0 | 0 | 4 |
 | Css | 606 | 129 | 170 | 8 |
 | Svg | 580 | 4 | 1 | 17 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v10.2.9` (2026-12-17)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-21
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 3,408 · **Forks**: 234 · **Open issues**: 266 · **Contributors**: 56
+- **Stars**: 3,407 · **Forks**: 232 · **Open issues**: 266 · **Contributors**: 57
 
 ## Totals (cumulative)
 
-- **Releases**: 115 · **Merged PRs**: 664 · **Open PRs**: 5 · **Closed issues**: 253 · **Open issues**: 13 · **Commits**: 1169
+- **Releases**: 115 · **Merged PRs**: 666 · **Open PRs**: 4 · **Closed issues**: 253 · **Open issues**: 13 · **Commits**: 1171
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 3 | 6 | 2 | 0 | 0 | 7 |
-| last60d | 2026-10-22 | 4 | 23 | 2 | 0 | 0 | 43 |
-| 90d | 2026-09-22 | 4 | 31 | 5 | 2 | 3 | 51 |
-| last180d | 2026-06-24 | 9 | 58 | 5 | 6 | 4 | 85 |
-| 360d | 2025-12-26 | 15 | 68 | 5 | 10 | 4 | 103 |
-| last720d | 2024-12-31 | 24 | 83 | 5 | 19 | 4 | 124 |
+| 30d | 2026-11-22 | 3 | 8 | 0 | 0 | 0 | 9 |
+| last60d | 2026-10-23 | 4 | 25 | 1 | 0 | 0 | 45 |
+| 90d | 2026-09-23 | 4 | 33 | 4 | 2 | 3 | 53 |
+| last180d | 2026-06-25 | 9 | 60 | 4 | 6 | 4 | 87 |
+| 360d | 2025-12-27 | 15 | 70 | 4 | 10 | 4 | 105 |
+| last720d | 2025-01-01 | 24 | 85 | 4 | 19 | 4 | 126 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for polaris lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:37:33Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:14:19Z._
