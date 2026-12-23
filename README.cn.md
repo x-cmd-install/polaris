@@ -26,13 +26,13 @@ x install polaris
 
 ## OpenSSF Scorecard 评分
 
-总评分: **4.6 / 10**
+总评分: **4.7 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 0/16 approved changesets -- score normalized to 0
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Code-Review** (1/10) — Found 3/21 approved changesets -- score normalized to 1
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
 
@@ -43,27 +43,27 @@ x install polaris
 ## 发布
 
 - **最新版本**: `v10.2.9` (2026-12-17)
-- **最近提交**: 2026-12-21
+- **最近提交**: 2026-12-22
 - **Release 含资产**: 16 个
 
 ## 流行度
 
-- **Star**: 3,407 · **Fork**: 232 · **开放 issue**: 266 · **贡献者**: 57
+- **Star**: 3,408 · **Fork**: 231 · **开放 issue**: 266 · **贡献者**: 57
 
 ## 累计统计
 
-- **发布数**: 115 · **已合并 PR**: 666 · **开放 PR**: 4 · **已关闭 issue**: 253 · **开放 issue**: 13 · **提交数**: 1171
+- **发布数**: 115 · **已合并 PR**: 666 · **开放 PR**: 1 · **已关闭 issue**: 255 · **开放 issue**: 11 · **提交数**: 1172
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 3 | 8 | 0 | 0 | 0 | 9 |
-| last60d | 2026-10-23 | 4 | 25 | 1 | 0 | 0 | 45 |
-| 90d | 2026-09-23 | 4 | 33 | 4 | 2 | 3 | 53 |
-| last180d | 2026-06-25 | 9 | 60 | 4 | 6 | 4 | 87 |
-| 360d | 2025-12-27 | 15 | 70 | 4 | 10 | 4 | 105 |
-| last720d | 2025-01-01 | 24 | 85 | 4 | 19 | 4 | 126 |
+| 30d | 2026-11-23 | 3 | 7 | 0 | 0 | 0 | 10 |
+| last60d | 2026-10-24 | 4 | 25 | 1 | 0 | 0 | 46 |
+| 90d | 2026-09-24 | 4 | 33 | 1 | 4 | 1 | 54 |
+| last180d | 2026-06-26 | 9 | 60 | 1 | 8 | 2 | 88 |
+| 360d | 2025-12-28 | 15 | 70 | 1 | 12 | 2 | 106 |
+| last720d | 2025-01-02 | 24 | 84 | 1 | 21 | 2 | 127 |
 
 ## Release 资产
 
@@ -95,4 +95,4 @@ polaris 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T07:14:20Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T07:12:08Z._

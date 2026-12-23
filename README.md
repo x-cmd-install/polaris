@@ -26,13 +26,13 @@ Total: **22,038** lines of code across **485** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **4.6 / 10**
+Overall score: **4.7 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 0/16 approved changesets -- score normalized to 0
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Code-Review** (1/10) — Found 3/21 approved changesets -- score normalized to 1
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v10.2.9` (2026-12-17)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-22
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 3,407 · **Forks**: 232 · **Open issues**: 266 · **Contributors**: 57
+- **Stars**: 3,408 · **Forks**: 231 · **Open issues**: 266 · **Contributors**: 57
 
 ## Totals (cumulative)
 
-- **Releases**: 115 · **Merged PRs**: 666 · **Open PRs**: 4 · **Closed issues**: 253 · **Open issues**: 13 · **Commits**: 1171
+- **Releases**: 115 · **Merged PRs**: 666 · **Open PRs**: 1 · **Closed issues**: 255 · **Open issues**: 11 · **Commits**: 1172
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 3 | 8 | 0 | 0 | 0 | 9 |
-| last60d | 2026-10-23 | 4 | 25 | 1 | 0 | 0 | 45 |
-| 90d | 2026-09-23 | 4 | 33 | 4 | 2 | 3 | 53 |
-| last180d | 2026-06-25 | 9 | 60 | 4 | 6 | 4 | 87 |
-| 360d | 2025-12-27 | 15 | 70 | 4 | 10 | 4 | 105 |
-| last720d | 2025-01-01 | 24 | 85 | 4 | 19 | 4 | 126 |
+| 30d | 2026-11-23 | 3 | 7 | 0 | 0 | 0 | 10 |
+| last60d | 2026-10-24 | 4 | 25 | 1 | 0 | 0 | 46 |
+| 90d | 2026-09-24 | 4 | 33 | 1 | 4 | 1 | 54 |
+| last180d | 2026-06-26 | 9 | 60 | 1 | 8 | 2 | 88 |
+| 360d | 2025-12-28 | 15 | 70 | 1 | 12 | 2 | 106 |
+| last720d | 2025-01-02 | 24 | 84 | 1 | 21 | 2 | 127 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for polaris lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:14:19Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T07:12:06Z._
