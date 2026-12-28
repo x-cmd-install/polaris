@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,408 · **Forks**: 232 · **Open issues**: 269 · **Contributors**: 57
+- **Stars**: 3,408 · **Forks**: 233 · **Open issues**: 269 · **Contributors**: 57
 
 ## Totals (cumulative)
 
-- **Releases**: 115 · **Merged PRs**: 667 · **Open PRs**: 3 · **Closed issues**: 255 · **Open issues**: 14 · **Commits**: 1174
+- **Releases**: 115 · **Merged PRs**: 667 · **Open PRs**: 6 · **Closed issues**: 255 · **Open issues**: 14 · **Commits**: 1174
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 2 | 8 | 2 | 0 | 3 | 12 |
-| last60d | 2026-10-28 | 4 | 26 | 3 | 0 | 3 | 48 |
-| 90d | 2026-09-28 | 4 | 33 | 3 | 4 | 4 | 56 |
-| last180d | 2026-06-30 | 9 | 61 | 3 | 7 | 5 | 90 |
-| 360d | 2026-01-01 | 15 | 71 | 3 | 12 | 5 | 108 |
-| last720d | 2025-01-06 | 23 | 85 | 3 | 21 | 5 | 128 |
+| 30d | 2026-11-28 | 2 | 7 | 5 | 0 | 3 | 10 |
+| last60d | 2026-10-29 | 4 | 26 | 6 | 0 | 3 | 42 |
+| 90d | 2026-09-29 | 4 | 33 | 6 | 4 | 4 | 53 |
+| last180d | 2026-07-01 | 9 | 61 | 6 | 7 | 5 | 86 |
+| 360d | 2026-01-02 | 15 | 71 | 6 | 12 | 5 | 108 |
+| last720d | 2025-01-07 | 23 | 85 | 6 | 21 | 5 | 128 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for polaris lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:53:25Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:36:46Z._
