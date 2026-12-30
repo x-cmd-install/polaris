@@ -30,9 +30,9 @@ Overall score: **4.7 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (1/10) — Found 3/21 approved changesets -- score normalized to 1
-- **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (1/10) — Found 3/20 approved changesets -- score normalized to 1
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Packaging** (-1/10) — packaging workflow not detected
 
 ## Source
 
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 115 · **Merged PRs**: 667 · **Open PRs**: 6 · **Closed issues**: 255 · **Open issues**: 14 · **Commits**: 1174
+- **Releases**: 115 · **Merged PRs**: 667 · **Open PRs**: 7 · **Closed issues**: 255 · **Open issues**: 14 · **Commits**: 1174
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 2 | 7 | 5 | 0 | 3 | 0 |
-| last60d | 2026-10-30 | 4 | 25 | 6 | 0 | 3 | 0 |
-| 90d | 2026-09-30 | 4 | 33 | 6 | 4 | 4 | 0 |
-| last180d | 2026-07-02 | 9 | 61 | 6 | 7 | 5 | 0 |
-| 360d | 2026-01-03 | 15 | 71 | 6 | 12 | 5 | 0 |
-| last720d | 2025-01-08 | 23 | 85 | 6 | 21 | 5 | 128 |
+| 30d | 2026-11-30 | 2 | 6 | 6 | 0 | 3 | 10 |
+| last60d | 2026-10-31 | 4 | 25 | 7 | 0 | 3 | 42 |
+| 90d | 2026-10-01 | 4 | 30 | 7 | 4 | 4 | 53 |
+| last180d | 2026-07-03 | 9 | 60 | 7 | 7 | 5 | 86 |
+| 360d | 2026-01-04 | 15 | 71 | 7 | 12 | 5 | 108 |
+| last720d | 2025-01-09 | 23 | 85 | 7 | 21 | 5 | 128 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for polaris lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:14:33Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:34:04Z._
